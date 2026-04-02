@@ -1,0 +1,38 @@
+{
+  "name": "cortex-engine",
+  "version": "1.0.0",
+  "description": "Codebase intelligence engine — knowledge graph, impact analysis, test discovery, and pattern drift detection. Works as CLI, MCP server, or CI tool.",
+  "type": "module",
+  "bin": {
+    "cortex": "bin/cortex.ts",
+    "cortex-mcp": "bin/cortex-mcp.ts"
+  },
+  "scripts": {
+    "test": "bun test-cortex.ts",
+    "agent": "bun bin/cortex.ts",
+    "mcp": "bun bin/cortex-mcp.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "keywords": [
+    "codebase",
+    "knowledge-graph",
+    "impact-analysis",
+    "test-discovery",
+    "mcp",
+    "claude",
+    "code-intelligence"
+  ]
+}
